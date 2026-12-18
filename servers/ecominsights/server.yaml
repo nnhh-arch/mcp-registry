@@ -1,0 +1,24 @@
+name: ecominsights
+type: remote
+meta:
+  category: analytics
+  tags:
+    - analytics
+    - ecommerce
+    - amazon
+    - market-research
+    - remote
+about:
+  title: Ecominsights
+  description: Amazon market data for AI assistants. Monthly sales, revenue, price, BSR and review estimates for products (ASINs), brands, sellers, keywords and categories, with monthly history. Read-only.
+  icon: https://www.google.com/s2/favicons?domain=ecominsights.io&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://api.ecominsights.io/functions/v1/mcp
+  headers:
+    Authorization: "Bearer ${ECOMINSIGHTS_API_KEY}"
+config:
+  secrets:
+    - name: ecominsights.api_key
+      env: ECOMINSIGHTS_API_KEY
+      example: ei_live_<YOUR_API_KEY>
